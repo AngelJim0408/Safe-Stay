@@ -1,0 +1,11 @@
+rank,name,category,neighbourhood,lat,lon,has_wikipedia,avg_monthly_incidents,hotels_within_1km,cheapest_nearby_hotel,cheapest_nearby_price,score
+1,Duboce Park,park,Haight Ashbury,37.769848,-122.433401,True,114.7,2,The Grove Inn,148.0,0.8089
+2,WWII Pacific War Memorial Hall,museum,Chinatown,37.793272,-122.406371,True,137.7,2,HI San Francisco Downtown Hostel,95.0,0.8006
+3,Alta Plaza Park,park,Pacific Heights,37.791181,-122.437674,True,166.7,2,Cow Hollow Inn and Suites,165.0,0.7902
+4,Top of the Mark,viewpoint,Nob Hill,37.791624,-122.410408,True,240.3,2,HI San Francisco Downtown Hostel,95.0,0.7638
+5,Cable Car Powerhouse and Barn,museum,Nob Hill,37.794885,-122.41192,True,240.3,2,HI San Francisco Downtown Hostel,95.0,0.7638
+6,Huntington Park,park,Nob Hill,37.792174,-122.412177,True,240.3,2,HI San Francisco Downtown Hostel,95.0,0.7638
+7,Alamo Square Historic District,attraction,Hayes Valley,37.777152,-122.434971,True,245.7,2,The Grove Inn,148.0,0.7619
+8,Panhandle,park,Golden Gate Park,37.772309,-122.44742,True,109.0,1,Stanyan Park Hotel,195.0,0.7609
+9,Conservatory of Flowers,attraction,Golden Gate Park,37.772615,-122.460224,True,109.0,1,Stanyan Park Hotel,195.0,0.7609
+10,Buena Vista Park,park,Haight Ashbury,37.76834,-122.441104,True,114.7,1,Beck's Motor Lodge,175.0,0.7589

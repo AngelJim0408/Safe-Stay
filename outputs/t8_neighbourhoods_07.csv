@@ -1,0 +1,6 @@
+rank,neighbourhood,attraction_count,avg_monthly_incidents,hotels_in_budget,median_nightly_price,score
+1,Financial District/South Beach,47,536.3,1,159.0,0.8237
+2,North Beach,27,325.7,1,189.0,0.7227
+3,Castro/Upper Market,16,212.0,1,175.0,0.6665
+4,Haight Ashbury,13,143.0,1,195.0,0.6636
+5,Lakeshore,47,134.7,0,,0.6557
