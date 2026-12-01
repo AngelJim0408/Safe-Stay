@@ -1,0 +1,89 @@
+selected_hotel,nearby_hotel,distance_km,neighbourhood,cheapest_nightly_usd,cheapest_site,stay_total_usd,within_budget,price_source,retrieved_at,price_age,status
+SoMa House,The Herbert Hotel,0.830,Tenderloin,56.0,Agoda.com,112.0,True,live,2026-12-01T19:02:19.983550+00:00,0 min old,priced
+SoMa House,Hotel Fiona,0.063,South of Market,63.0,Vio.com,126.0,True,live,2026-12-01T19:00:26.364758+00:00,2 min old,priced
+SoMa House,Grant Plaza Hotel,1.431,Financial District/South Beach,64.0,Agoda.com,128.0,True,live,2026-12-01T19:00:19.402275+00:00,2 min old,priced
+SoMa House,Hotel Garrett,0.088,South of Market,66.0,Vio.com,132.0,True,live,2026-12-01T18:58:28.911438+00:00,4 min old,priced
+SoMa House,Nob Hill Hotel,1.254,Nob Hill,75.0,Agoda.com,150.0,True,live,2026-12-01T19:02:43.383572+00:00,0 min old,priced
+SoMa House,Hotel Epik,0.948,Tenderloin,79.0,Agoda.com,158.0,True,live,2026-12-01T19:02:29.250162+00:00,0 min old,priced
+SoMa House,Hotel Mayflower,1.223,Nob Hill,83.0,Agoda.com,166.0,True,live,2026-12-01T19:02:13.072175+00:00,0 min old,priced
+SoMa House,The Grant Hotel,1.227,Nob Hill,84.0,Agoda.com,168.0,True,live,2026-12-01T19:02:53.316450+00:00,0 min old,priced
+SoMa House,The Mosser,0.791,South of Market,89.0,Agoda.com,178.0,True,live,2026-12-01T19:00:45.208089+00:00,2 min old,priced
+SoMa House,Chancellor Hotel on Union Square,1.096,Nob Hill,89.0,Agoda.com,178.0,True,live,2026-12-01T18:58:00.646018+00:00,4 min old,priced
+SoMa House,Marines' Memorial Club & Hotel,1.104,Nob Hill,93.0,Agoda.com,186.0,True,live,2026-12-01T19:01:08.248632+00:00,1 min old,priced
+SoMa House,The Hotel Majestic,1.653,Pacific Heights,94.0,Agoda.com,188.0,True,live,2026-12-01T19:01:13.473027+00:00,1 min old,priced
+SoMa House,"Club Quarters Hotel Embarcadero, San Francisco",1.985,Chinatown,97.0,Agoda.com,194.0,True,live,2026-12-01T18:59:08.030575+00:00,3 min old,priced
+SoMa House,Hotel Julian,1.204,Nob Hill,105.0,Trip.com,210.0,True,live,2026-12-01T19:00:54.322176+00:00,1 min old,priced
+SoMa House,Holiday Inn San Francisco-Golden Gateway by IHG,1.612,Nob Hill,106.0,Vio.com,212.0,True,live,2026-12-01T18:59:48.992672+00:00,3 min old,priced
+SoMa House,The Marker Union Square San Francisco,0.882,Tenderloin,112.0,Agoda.com,224.0,True,live,2026-12-01T18:58:19.078299+00:00,4 min old,priced
+SoMa House,Hotel Emblem San Francisco,1.141,Nob Hill,117.0,Agoda.com,234.0,True,live,2026-12-01T18:59:44.075266+00:00,3 min old,priced
+SoMa House,Axiom Hotel,0.685,Tenderloin,119.0,Agoda.com,238.0,True,live,2026-12-01T19:01:20.391466+00:00,1 min old,priced
+SoMa House,"Staypineapple, An Elegant Hotel, Union Square",0.926,Tenderloin,119.0,Agoda.com,238.0,True,live,2026-12-01T19:00:00.275450+00:00,2 min old,priced
+SoMa House,Handlery Union Square Hotel,0.922,Tenderloin,120.0,Agoda.com,240.0,True,live,2026-12-01T18:59:24.821374+00:00,3 min old,priced
+SoMa House,Hotel Spero,0.826,Tenderloin,123.0,Agoda.com,246.0,True,live,2026-12-01T19:02:24.447715+00:00,0 min old,priced
+SoMa House,Hotel Zelos San Francisco,0.816,South of Market,129.0,Official Site,258.0,True,live,2026-12-01T19:01:30.163275+00:00,1 min old,priced
+SoMa House,Stanford Court San Francisco,1.432,Nob Hill,153.0,Official Site,306.0,True,live,2026-12-01T18:59:17.857836+00:00,3 min old,priced
+SoMa House,The Orchard Garden Hotel,1.380,Financial District/South Beach,162.0,Agoda.com,324.0,True,live,2026-12-01T19:01:03.745783+00:00,1 min old,priced
+SoMa House,Hilton San Francisco Financial District,1.891,Chinatown,164.0,Agoda.com,328.0,True,live,2026-12-01T18:59:03.213025+00:00,3 min old,priced
+SoMa House,Parc 55 San Francisco - a Hilton Hotel,0.661,Tenderloin,168.0,Agoda.com,336.0,True,live,2026-12-01T19:00:04.860772+00:00,2 min old,priced
+SoMa House,Beacon Grand A Union Square Hotel,1.126,Financial District/South Beach,174.0,Agoda.com,348.0,True,live,2026-12-01T18:58:14.470312+00:00,4 min old,priced
+SoMa House,InterContinental Mark Hopkins San Francisco by IHG,1.406,Nob Hill,177.0,IHG,354.0,True,live,2026-12-01T18:58:23.688860+00:00,4 min old,priced
+SoMa House,InterContinental San Francisco by IHG,0.563,South of Market,216.0,Agoda.com,432.0,True,live,2026-12-01T19:01:25.351803+00:00,1 min old,priced
+SoMa House,Galleria Park Hotel,1.324,Financial District/South Beach,220.0,Agoda.com,440.0,True,live,2026-12-01T19:00:31.075857+00:00,2 min old,priced
+SoMa House,Hotel Nikko San Francisco,0.772,Tenderloin,236.0,Booking.com,472.0,True,live,2026-12-01T18:59:29.431712+00:00,3 min old,priced
+SoMa House,Hotel Kabuki - JDV by Hyatt,1.835,Japantown,242.0,Agoda.com,484.0,True,live,2026-12-01T19:01:34.671332+00:00,1 min old,priced
+SoMa House,San Francisco Marriott Marquis,0.855,Financial District/South Beach,246.0,Booking.com,492.0,True,live,2026-12-01T19:01:49.064260+00:00,1 min old,priced
+SoMa House,Fairmont San Francisco,1.497,Nob Hill,250.0,Fairmont,500.0,True,live,2026-12-01T18:58:09.760011+00:00,4 min old,priced
+SoMa House,Grand Hyatt San Francisco,1.160,Financial District/South Beach,254.0,Booking.com,508.0,False,live,2026-12-01T19:02:38.466781+00:00,0 min old,priced
+SoMa House,Hotel VIA,1.641,Mission Bay,257.0,Vio.com,514.0,False,live,2026-12-01T19:00:14.797326+00:00,2 min old,priced
+SoMa House,Hyatt Place San Francisco Downtown,1.527,Mission Bay,260.0,Booking.com,520.0,False,live,2026-12-01T19:01:54.403825+00:00,0 min old,priced
+SoMa House,Hilton San Francisco Union Square,0.766,Tenderloin,275.0,Booking.com,550.0,False,live,2026-12-01T19:01:59.144325+00:00,0 min old,priced
+SoMa House,LUMA Hotel San Francisco,1.776,Mission Bay,308.0,Agoda.com,616.0,False,live,2026-12-01T18:58:48.878368+00:00,4 min old,priced
+SoMa House,The Westin St. Francis San Francisco on Union Square,0.992,Tenderloin,316.0,Booking.com,632.0,False,live,2026-12-01T19:00:58.843998+00:00,1 min old,priced
+SoMa House,Omni San Francisco Hotel,1.668,Financial District/South Beach,323.0,Vio.com,646.0,False,live,2026-12-01T18:58:58.168099+00:00,3 min old,priced
+SoMa House,"Palace Hotel, A Luxury Collection Hotel, San Francisco",1.277,Financial District/South Beach,380.0,LuxuryCollection,760.0,False,live,2026-12-01T18:59:34.044796+00:00,3 min old,priced
+SoMa House,"The Jay, Autograph Collection",1.923,Chinatown,709.0,Trip.com,1418.0,False,live,2026-12-01T19:02:33.858571+00:00,0 min old,priced
+The Herbert Hotel,SoMa House,0.830,South of Market,55.0,Agoda.com,110.0,True,live,2026-12-01T19:00:40.463975+00:00,2 min old,priced
+The Herbert Hotel,Hotel Fiona,0.876,South of Market,63.0,Vio.com,126.0,True,live,2026-12-01T19:00:26.364758+00:00,2 min old,priced
+The Herbert Hotel,Grant Plaza Hotel,0.605,Financial District/South Beach,64.0,Agoda.com,128.0,True,live,2026-12-01T19:00:19.402275+00:00,2 min old,priced
+The Herbert Hotel,Hotel Garrett,0.846,South of Market,66.0,Vio.com,132.0,True,live,2026-12-01T18:58:28.911438+00:00,4 min old,priced
+The Herbert Hotel,Nob Hill Hotel,0.826,Nob Hill,75.0,Agoda.com,150.0,True,live,2026-12-01T19:02:43.383572+00:00,0 min old,priced
+The Herbert Hotel,Hotel Epik,1.021,Tenderloin,79.0,Agoda.com,158.0,True,live,2026-12-01T19:02:29.250162+00:00,0 min old,priced
+The Herbert Hotel,Hotel Mayflower,0.587,Nob Hill,83.0,Agoda.com,166.0,True,live,2026-12-01T19:02:13.072175+00:00,0 min old,priced
+The Herbert Hotel,The Grant Hotel,0.430,Nob Hill,84.0,Agoda.com,168.0,True,live,2026-12-01T19:02:53.316450+00:00,0 min old,priced
+The Herbert Hotel,Chancellor Hotel on Union Square,0.277,Nob Hill,89.0,Agoda.com,178.0,True,live,2026-12-01T18:58:00.646018+00:00,4 min old,priced
+The Herbert Hotel,The Mosser,0.299,South of Market,89.0,Agoda.com,178.0,True,live,2026-12-01T19:00:45.208089+00:00,2 min old,priced
+The Herbert Hotel,Marines' Memorial Club & Hotel,0.350,Nob Hill,93.0,Agoda.com,186.0,True,live,2026-12-01T19:01:08.248632+00:00,1 min old,priced
+The Herbert Hotel,The Hotel Majestic,1.521,Pacific Heights,94.0,Agoda.com,188.0,True,live,2026-12-01T19:01:13.473027+00:00,1 min old,priced
+The Herbert Hotel,"Club Quarters Hotel Embarcadero, San Francisco",1.194,Chinatown,97.0,Agoda.com,194.0,True,live,2026-12-01T18:59:08.030575+00:00,3 min old,priced
+The Herbert Hotel,Hotel Julian,0.734,Nob Hill,105.0,Trip.com,210.0,True,live,2026-12-01T19:00:54.322176+00:00,1 min old,priced
+The Herbert Hotel,Holiday Inn San Francisco-Golden Gateway by IHG,1.274,Nob Hill,106.0,Vio.com,212.0,True,live,2026-12-01T18:59:48.992672+00:00,3 min old,priced
+The Herbert Hotel,The Marker Union Square San Francisco,0.316,Tenderloin,112.0,Agoda.com,224.0,True,live,2026-12-01T18:58:19.078299+00:00,4 min old,priced
+The Herbert Hotel,Hotel Emblem San Francisco,0.354,Nob Hill,117.0,Agoda.com,234.0,True,live,2026-12-01T18:59:44.075266+00:00,3 min old,priced
+The Herbert Hotel,Axiom Hotel,0.151,Tenderloin,119.0,Agoda.com,238.0,True,live,2026-12-01T19:01:20.391466+00:00,1 min old,priced
+The Herbert Hotel,"Staypineapple, An Elegant Hotel, Union Square",0.429,Tenderloin,119.0,Agoda.com,238.0,True,live,2026-12-01T19:00:00.275450+00:00,2 min old,priced
+The Herbert Hotel,Handlery Union Square Hotel,0.123,Tenderloin,120.0,Agoda.com,240.0,True,live,2026-12-01T18:59:24.821374+00:00,3 min old,priced
+The Herbert Hotel,Hotel Spero,0.304,Tenderloin,123.0,Agoda.com,246.0,True,live,2026-12-01T19:02:24.447715+00:00,0 min old,priced
+The Herbert Hotel,Hotel Zelos San Francisco,0.244,South of Market,129.0,Official Site,258.0,True,live,2026-12-01T19:01:30.163275+00:00,1 min old,priced
+The Herbert Hotel,Hotel Griffon,1.578,Financial District/South Beach,149.0,Trip.com,298.0,True,live,2026-12-01T18:59:12.842152+00:00,3 min old,priced
+The Herbert Hotel,Stanford Court San Francisco,0.628,Nob Hill,153.0,Official Site,306.0,True,live,2026-12-01T18:59:17.857836+00:00,3 min old,priced
+The Herbert Hotel,The Orchard Garden Hotel,0.563,Financial District/South Beach,162.0,Agoda.com,324.0,True,live,2026-12-01T19:01:03.745783+00:00,1 min old,priced
+The Herbert Hotel,Hilton San Francisco Financial District,1.067,Chinatown,164.0,Agoda.com,328.0,True,live,2026-12-01T18:59:03.213025+00:00,3 min old,priced
+The Herbert Hotel,Parc 55 San Francisco - a Hilton Hotel,0.179,Tenderloin,168.0,Agoda.com,336.0,True,live,2026-12-01T19:00:04.860772+00:00,2 min old,priced
+The Herbert Hotel,Beacon Grand A Union Square Hotel,0.303,Financial District/South Beach,174.0,Agoda.com,348.0,True,live,2026-12-01T18:58:14.470312+00:00,4 min old,priced
+The Herbert Hotel,InterContinental Mark Hopkins San Francisco by IHG,0.620,Nob Hill,177.0,IHG,354.0,True,live,2026-12-01T18:58:23.688860+00:00,4 min old,priced
+The Herbert Hotel,InterContinental San Francisco by IHG,0.564,South of Market,216.0,Agoda.com,432.0,True,live,2026-12-01T19:01:25.351803+00:00,1 min old,priced
+The Herbert Hotel,Galleria Park Hotel,0.563,Financial District/South Beach,220.0,Agoda.com,440.0,True,live,2026-12-01T19:00:31.075857+00:00,2 min old,priced
+The Herbert Hotel,Hotel Nikko San Francisco,0.111,Tenderloin,236.0,Booking.com,472.0,True,live,2026-12-01T18:59:29.431712+00:00,3 min old,priced
+The Herbert Hotel,Hotel Kabuki - JDV by Hyatt,1.829,Japantown,242.0,Agoda.com,484.0,True,live,2026-12-01T19:01:34.671332+00:00,1 min old,priced
+The Herbert Hotel,San Francisco Marriott Marquis,0.399,Financial District/South Beach,246.0,Booking.com,492.0,True,live,2026-12-01T19:01:49.064260+00:00,1 min old,priced
+The Herbert Hotel,Fairmont San Francisco,0.717,Nob Hill,250.0,Fairmont,500.0,True,live,2026-12-01T18:58:09.760011+00:00,4 min old,priced
+The Herbert Hotel,Grand Hyatt San Francisco,0.331,Financial District/South Beach,254.0,Booking.com,508.0,False,live,2026-12-01T19:02:38.466781+00:00,0 min old,priced
+The Herbert Hotel,Harbor Court Hotel,1.571,Financial District/South Beach,254.0,Vio.com,508.0,False,live,2026-12-01T19:01:39.380963+00:00,1 min old,priced
+The Herbert Hotel,Hotel VIA,1.676,Mission Bay,257.0,Vio.com,514.0,False,live,2026-12-01T19:00:14.797326+00:00,2 min old,priced
+The Herbert Hotel,Hyatt Place San Francisco Downtown,1.613,Mission Bay,260.0,Booking.com,520.0,False,live,2026-12-01T19:01:54.403825+00:00,0 min old,priced
+The Herbert Hotel,Hilton San Francisco Union Square,0.187,Tenderloin,275.0,Booking.com,550.0,False,live,2026-12-01T19:01:59.144325+00:00,0 min old,priced
+The Herbert Hotel,The Westin St. Francis San Francisco on Union Square,0.181,Tenderloin,316.0,Booking.com,632.0,False,live,2026-12-01T19:00:58.843998+00:00,1 min old,priced
+The Herbert Hotel,Omni San Francisco Hotel,0.865,Financial District/South Beach,323.0,Vio.com,646.0,False,live,2026-12-01T18:58:58.168099+00:00,3 min old,priced
+The Herbert Hotel,"Palace Hotel, A Luxury Collection Hotel, San Francisco",0.598,Financial District/South Beach,380.0,LuxuryCollection,760.0,False,live,2026-12-01T18:59:34.044796+00:00,3 min old,priced
+The Herbert Hotel,Hyatt Regency San Francisco,1.409,Financial District/South Beach,404.0,Agoda.com,808.0,False,live,2026-12-01T19:00:35.889604+00:00,2 min old,priced
+The Herbert Hotel,"The Jay, Autograph Collection",1.146,Chinatown,709.0,Trip.com,1418.0,False,live,2026-12-01T19:02:33.858571+00:00,0 min old,priced
