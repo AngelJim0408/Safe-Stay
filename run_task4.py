@@ -14,6 +14,8 @@ from urllib.parse import urlparse
 
 import requests
 
+import config
+
 XOTELO = "https://data.xotelo.com/api"
 SERPAPI = "https://serpapi.com/search"
 USER_AGENT = "SafeStay-CS4371-student-project/1.0"
@@ -42,12 +44,6 @@ def age_text(iso_time):
 
 
 class CachedClient:
-    """GET JSON with an on-disk cache, a per-host delay and an outage breaker.
-
-    mode 'cache'   : use a saved response if there is one, otherwise call the API
-    mode 'live'    : call the API; fall back to the saved response if the call fails
-    mode 'offline' : saved responses only
-    """
 
     def __init__(self, cache_dir="cache", mode="cache", delay=1.1, max_failures=3):
         self.dir = Path(cache_dir)
@@ -76,7 +72,6 @@ class CachedClient:
         (folder / f"{stamp}.json").write_text(json.dumps(record), encoding="utf-8")
 
     def get(self, url, params=None, check=None):
-        """Return (data, meta). `check(data)` returns an error string or None."""
         params = params or {}
         folder, public = self._folder(url, params)
         saved = self._latest(folder)
@@ -135,8 +130,6 @@ class CachedClient:
 
 
 def point_in_ring(lon, lat, ring):
-    """Ray casting: count the edges crossed by a ray going east from the point.
-    An odd count means the point is inside the ring."""
     inside = False
     j = len(ring) - 1
     for i in range(len(ring)):
@@ -202,7 +195,6 @@ def make_hotel(key, name, lat, lon, area):
 
 
 def set_prices(hotel, offers, meta, nights, rooms):
-    """offers = list of (site, nightly_price_per_room, tax_or_None)."""
     for site, price, tax in offers:
         if site and isinstance(price, (int, float)) and price > 0:
             if site not in hotel["prices"] or price < hotel["prices"][site]:
@@ -231,7 +223,6 @@ def xotelo_check(data):
 
 
 def xotelo_hotels(client, areas, wanted):
-    """Page through /list until `wanted` hotels inside the city have been found."""
     hotels, seen, offset = [], set(), 0
     while len(hotels) < wanted and offset < 1000:
         try:
@@ -295,7 +286,7 @@ def serpapi_search(client, areas, wanted, check_in, nights, guests, rooms):
     not sent, so this source is only used for one-room searches."""
     if rooms != 1:
         raise ServiceError("the SerpApi backup supports one-room searches only")
-    key = os.environ.get("SERPAPI_KEY", "")
+    key = config.SERPAPI_KEY
     if not key and client.mode != "offline":
         print("Note: SERPAPI_KEY is not set; only cached backup data can be used.",
               file=sys.stderr)
@@ -347,19 +338,16 @@ def normalise(text):
 
 
 def load_task2_top5(path):
-    """Expected CSV columns: list, neighbourhood. The rows of the 'most incidents'
-    list must have list = top5_most. Use Analysis Neighborhood names."""
     with open(path, newline="", encoding="utf-8-sig") as handle:
         rows = list(csv.DictReader(handle))
     top = [r["neighbourhood"] for r in rows
-           if (r.get("list") or "").strip().lower() == "top5_most" and r.get("neighbourhood")]
+           if (r.get("list_name") or "").strip().lower() == "most_incidents"]
     if len(top) != 5:
-        raise ValueError(f"{path}: expected 5 rows with list=top5_most, found {len(top)}.")
+        raise ValueError(f"{path}: expected 5 rows with list_name=most_incidents, found {len(top)}.")
     return top
 
 
 def check_top5(top5, areas):
-    """Fail loudly on a name that matches nothing, so no exclusion is silently skipped."""
     known = {normalise(a["name"]) for a in areas}
     unknown = [t for t in top5 if normalise(t) not in known]
     if len({normalise(t) for t in top5}) != 5:
@@ -395,7 +383,6 @@ def pick_hotel(hotels, query):
 
 
 def nearby_hotels(anchor, hotels, radius_km=2.0):
-    """Every other hotel within the radius, cheapest first; unpriced ones last."""
     found = []
     for hotel in hotels:
         if hotel["hotel_key"] == anchor["hotel_key"]:
@@ -538,7 +525,7 @@ def build_parser():
     p.add_argument("--max-hotels", type=positive_int, default=60,
                    help="use 60 for submission; 20 for the live demo")
     group = p.add_mutually_exclusive_group()
-    group.add_argument("--task2", help="Task 2 CSV for the check-in month")
+    group.add_argument("--task2", help="Task 2 CSV (default: outputs/t2_outlook_<check-in month>.csv)")
     group.add_argument("--top5", help="five neighbourhood names, separated by ';'")
     p.add_argument("--nearby", action="append", default=[],
                    help="hotel name or key; repeat for several hotels")
@@ -547,8 +534,8 @@ def build_parser():
     mode.add_argument("--live", action="store_true", help="call the API again")
     mode.add_argument("--offline", action="store_true", help="cache only")
     p.add_argument("--boundaries", help="local GeoJSON file instead of downloading")
-    p.add_argument("--cache-dir", default="cache")
-    p.add_argument("--out-dir", default=".")
+    p.add_argument("--cache-dir", default=str(config.DATA_DIR / "cache" / "hotels"))
+    p.add_argument("--out-dir", default=str(config.OUTPUT_DIR))
     return p
 
 
@@ -568,6 +555,9 @@ def main(argv=None):
     started = time.monotonic()
     try:
         top5 = None
+        default_t2 = config.OUTPUT_DIR / f"t2_outlook_{args.check_in.month:02d}.csv"
+        if not args.task2 and not args.top5 and default_t2.exists():
+            args.task2 = str(default_t2)
         if args.task2:
             top5 = load_task2_top5(args.task2)
         elif args.top5:
