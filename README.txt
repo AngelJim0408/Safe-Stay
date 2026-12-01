@@ -33,3 +33,6 @@ python run_task1.py               - download, clean, classify, summarise
 python run_task2.py --month 7     - outlook + LLM summary (add --no-llm to skip the LLM)
 python run_task2.py --month 1
 
+How to run TASK 4:
+
+python run_task4.py --check-in 2027-01-15 --nights 3 --guests 2 --budget 250
